@@ -17,6 +17,7 @@ from django.conf import settings
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_STORE_DIR = BASE_DIR / 'work'
+DATA_STORE_DIR.mkdir(parents=True, exist_ok=True)
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
@@ -98,7 +99,7 @@ DATABASES = {
 }
 
 MQTT_ENDPOINT = {
-    'host': 'mqtt',
+    'host': 'mqtt.myvpn.id.vn',
     'port': 8883,
     'project': 'openmoxie',
     'cert_required': False,

@@ -2,9 +2,10 @@ paho-mqtt
 jwt
 requests
 protobuf==4.25.3
-numpy==1.26.4
+numpy==2.2.0
 soundfile==0.12.1
 openai
+websocket-client
 django
 django-debug-toolbar
 django-jquery
