@@ -6,6 +6,7 @@ numpy==2.2.0
 soundfile==0.12.1
 openai
 websocket-client
+pyogg
 django
 django-debug-toolbar
 django-jquery

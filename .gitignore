@@ -9,3 +9,4 @@ local/work/**/*
 !local/work/.gitkeep
 site/work/db.sqlite3
 /site/work
+*.wav
